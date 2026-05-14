@@ -1,0 +1,7 @@
+env.yaml
+*.db
+workspace/
+__pycache__/
+*.pyc
+.env
+backups/
